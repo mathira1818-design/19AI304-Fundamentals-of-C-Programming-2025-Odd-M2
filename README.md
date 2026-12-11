@@ -1,4 +1,4 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
+<img width="1919" height="682" alt="image" src="https://github.com/user-attachments/assets/5a90faa2-97a6-42f1-a2bf-f45bbc71ad3a" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
 ## 3. Implementation of programs using conditional statements.
 ## 4. Implementation of programs using various control statements.
@@ -56,7 +56,55 @@
 ### Step 11:
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    float math, science, english, average;
+
+    printf("Enter Math marks: ");
+    scanf("%f", &math);
+
+    printf("Enter Science marks: ");
+    scanf("%f", &science);
+
+    printf("Enter English marks: ");
+    scanf("%f", &english);
+
+    average = (math + science + english) / 3.0;
+
+    printf("\nAverage Marks = %.2f\n", average);
+
+    if (average >= 90.0)
+    {
+        printf("Grade = A");
+    }
+    else
+    {
+        if (average >= 75.0)
+        {
+            printf("Grade = B");
+        }
+        else
+        {
+            if (average >= 50.0)
+            {
+                printf("Grade = C");
+            }
+            else
+            {
+                printf("Grade = F");
+            }
+        }
+    }
+
+    return 0;
+}
+
 # Output:
+<img width="1908" height="677" alt="image" src="https://github.com/user-attachments/assets/2ffbe567-4435-45e2-a60b-889063c2dd52" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,14 +136,33 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int i, num = 15;
+
+    printf("Multiplication Table of %d\n", num);
+
+    for(i = 1; i <= 10; i++)
+    {
+        printf("%d x %d = %d\n", num, i, num * i);
+    }
+
+    return 0;
+}
+
 # Output:
+<img width="1917" height="673" alt="image" src="https://github.com/user-attachments/assets/e30a4c7e-a20e-49c2-986b-805bfe7bce18" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
-# Ex.No:8
-  Develop a C program to check whether a given number is prime or not.
+# Ex.No:8 
+ Develop a C program to check whether a given number is prime or not.
 # Date : 
 # Aim:
  To develop a C program that determines whether an input number is a prime number using a while loop.
@@ -131,7 +198,47 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int num, i, flag = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if (num <= 1)
+    {
+        flag = 1;
+    }
+    else
+    {
+        for (i = 2; i <= num / 2; i++)
+        {
+            if (num % i == 0)
+            {
+                flag = 1;
+                break;
+            }
+        }
+    }
+
+    if (flag == 0)
+    {
+        printf("%d is a Prime Number", num);
+    }
+    else
+    {
+        printf("%d is Not a Prime Number", num);
+    }
+
+    return 0;
+}
+
 # Output:
+<img width="1919" height="681" alt="image" src="https://github.com/user-attachments/assets/95772841-5af5-4bb1-95fa-49df9b061b38" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +286,37 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 1; i <= 5; i++)
+    {
+        for(j = 1; j <= 5; j++)
+        {
+            if(i == 1)
+                printf("%d", j);
+            else if(i == 5)
+                printf("%d", 6 - j);
+            else if(j == 1)
+                printf("%d", i);
+            else if(j == 5)
+                printf("%d", 6 - i);
+            else
+                printf(" ");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
 # Output:
+<img width="1919" height="682" alt="image" src="https://github.com/user-attachments/assets/de60b42d-26cd-43d3-92f9-00b3790e6f3d" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +369,35 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  # Program:
+  
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 0; i <= 7; i++)
+    {
+        for(j = 7 - i; j <= 7; j++)
+        {
+            printf("%d ", j);
+        }
+
+        for(j = 6; j >= 7 - i; j--)
+        {
+            printf("%d ", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+
+  # Output:
+  <img width="1919" height="682" alt="image" src="https://github.com/user-attachments/assets/78037019-46a6-4b04-8a14-82d87e8bd8f0" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
