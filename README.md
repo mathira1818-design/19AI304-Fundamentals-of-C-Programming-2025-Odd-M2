@@ -1,4 +1,4 @@
-<img width="1919" height="682" alt="image" src="https://github.com/user-attachments/assets/5a90faa2-97a6-42f1-a2bf-f45bbc71ad3a" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
+
 # IAPR-2- Module 2 - FoC
 ## 3. Implementation of programs using conditional statements.
 ## 4. Implementation of programs using various control statements.
